@@ -4,7 +4,7 @@
 
 ## 安裝
 
-1. 用 Android 手機打開 [最新版本](../../releases/latest)，下載 `shanji-<版本>.apk`。
+1. 用 Android 手機打開 [最新版本](https://github.com/hitobias/shanji-android/releases/latest)，下載 `shanji-<版本>.apk`。
 2. 點下載好的檔案安裝。第一次會要求允許瀏覽器或檔案管理員「安裝不明應用程式」，照畫面打開即可。
 3. 已經裝過的話，直接安裝新版就會更新，資料會保留。
 
